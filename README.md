@@ -311,3 +311,10 @@ The application logic, retrieval approach, and generated responses were reviewed
 The Procurement Insight Assistant demonstrates how structured supplier data, Python-based analytics, FastAPI, and a large language model can be combined to build a procurement question-answering service.
 
 The solution focuses on data-grounded responses, traceable source records, and transparent handling of unavailable information.
+
+
+Demo Video
+
+Watch the working demonstration of the Procurement Insight Assistant:
+
+"▶ Watch Project Demo" (https://drive.google.com/file/d/1pCL6Q41me5Tv6PXE5FXFHm4SYCRgovi0/view?usp=sharing)
